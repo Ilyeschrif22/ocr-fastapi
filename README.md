@@ -29,7 +29,6 @@ Interactive docs: http://127.0.0.1:8000/docs
 
 | Method | Endpoint | Description             |
 |--------|----------|-------------------------|
-| GET    | /health  | Health check            |
 | POST   | /ocr     | Extract text from image |
 
 ## Usage Examples
